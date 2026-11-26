@@ -54,9 +54,11 @@ A React Native and Expo mobile app for viewing, adding, and tracking exercises.
 
 ---
 
-## 📫 Connect
+## 📫 Connect With Me
 
-- GitHub: [@tayyabswati051-art](https://github.com/tayyabswati051-art)
+- **Email:** [tayyabtack@gmail.com](mailto:tayyabtack@gmail.com)
+- **LinkedIn:** [tayyab-khan-794361282](https://www.linkedin.com/in/tayyab-khan-794361282/)
+- **GitHub:** [@tayyabswati051-art](https://github.com/tayyabswati051-art)
 
 ---
 
