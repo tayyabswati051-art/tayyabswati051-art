@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Tayyab Khan — Frontend Developer and WordPress Developer" width="100%" />
+</p>
+
 <!-- PROFILE INTRO -->
 <h1 align="center">Hi, I'm Tayyab Khan 👋</h1>
 <h3 align="center">Frontend Developer | WordPress & Web Development</h3>
