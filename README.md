@@ -2,7 +2,6 @@
   <img src="assets/profile-banner-v2.svg?v=3" alt="Tayyab Khan — Frontend Developer and WordPress Developer" width="100%" />
 </p>
 
-<!-- PROFILE INTRO -->
 <h1 align="center">Hi, I'm Tayyab Khan 👋</h1>
 <h3 align="center">Frontend Developer | WordPress & Web Development</h3>
 
@@ -11,17 +10,21 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/OPEN_TO-OPPORTUNITIES-0B1220?style=for-the-badge&labelColor=0B1220&color=38BDF8" alt="Open to opportunities" />
+</p>
+
+<p align="center">
   <a href="mailto:tayyabtack@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Tayyab" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-0B1220?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email Tayyab" />
   </a>
   <a href="https://www.linkedin.com/in/tayyab-khan-794361282/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="Connect on LinkedIn" />
   </a>
 </p>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
 I'm a Karachi-based Frontend Developer with **2 years of professional web development experience**. I build responsive websites and practical web interfaces, and I also work with WordPress to create and customize websites for different needs.
 
@@ -33,7 +36,7 @@ I'm a Karachi-based Frontend Developer with **2 years of professional web develo
 - 📍 Karachi, Pakistan.
 - 🤝 Open to suitable frontend opportunities and freelance collaborations.
 
-## Services & Areas of Focus
+## ✦ Services & Areas of Focus
 
 - Responsive website development
 - WordPress website development and customization
@@ -42,36 +45,36 @@ I'm a Karachi-based Frontend Developer with **2 years of professional web develo
 - Frontend UI implementation
 - Website maintenance and layout improvements
 
-## Tech Stack
+## 🧰 Tech Stack
 
 ### Frontend Development
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Bootstrap%205-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
+  <img src="https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=38BDF8" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bootstrap%205-0B1220?style=for-the-badge&logo=bootstrap&logoColor=38BDF8" alt="Bootstrap 5" />
+  <img src="https://img.shields.io/badge/jQuery-0B1220?style=for-the-badge&logo=jquery&logoColor=38BDF8" alt="jQuery" />
 </p>
 
 ### WordPress & E-commerce
 <p>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+  <img src="https://img.shields.io/badge/WordPress-0B1220?style=for-the-badge&logo=wordpress&logoColor=38BDF8" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Elementor-0B1220?style=for-the-badge&logo=elementor&logoColor=38BDF8" alt="Elementor" />
+  <img src="https://img.shields.io/badge/WooCommerce-0B1220?style=for-the-badge&logo=woocommerce&logoColor=38BDF8" alt="WooCommerce" />
 </p>
 
 ### Tools
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=38BDF8" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-0B1220?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" alt="Visual Studio Code" />
 </p>
 
 **Currently learning:** React.js
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 1. ShopFlow — Admin Dashboard
 A responsive, frontend-only commerce dashboard with product, order, and customer management, interactive charts, demo authentication, and LocalStorage persistence.
@@ -96,23 +99,23 @@ A mobile application for browsing exercises, adding new exercises, viewing exerc
 
 ---
 
-## GitHub Activity
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tayyabswati051-art&show_icons=true&hide_border=true&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&bg_color=0D1117" alt="Tayyab's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tayyabswati051-art&layout=compact&hide_border=true&title_color=60A5FA&text_color=C9D1D9&bg_color=0D1117" alt="Most used programming languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tayyabswati051-art&show_icons=true&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&bg_color=0B1220" alt="Tayyab's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tayyabswati051-art&layout=compact&hide_border=true&title_color=38BDF8&text_color=CBD5E1&bg_color=0B1220" alt="Most used programming languages" />
 </p>
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
 I'm interested in connecting with recruiters, teams, and clients looking for frontend or WordPress development support.
 
 <p>
-  <a href="mailto:tayyabtack@gmail.com"><img src="https://img.shields.io/badge/Email-tayyabtack%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/tayyab-khan-794361282/"><img src="https://img.shields.io/badge/LinkedIn-Tayyab%20Khan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/tayyabswati051-art"><img src="https://img.shields.io/badge/GitHub-tayyabswati051--art-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:tayyabtack@gmail.com"><img src="https://img.shields.io/badge/Email-tayyabtack%40gmail.com-0B1220?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/tayyab-khan-794361282/"><img src="https://img.shields.io/badge/LinkedIn-Tayyab%20Khan-0B1220?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="https://github.com/tayyabswati051-art"><img src="https://img.shields.io/badge/GitHub-tayyabswati051--art-0B1220?style=flat-square&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
 </p>
 
 <p align="center"><i>Thanks for visiting my profile!</i></p>
