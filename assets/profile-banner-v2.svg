@@ -1,55 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">Tayyab Khan — Frontend Developer</title>
-  <desc id="desc">A refined dark graphite portfolio banner with clear typography, subtle blue accents, and a minimal code-inspired visual.</desc>
+  <desc id="desc">A bold personal brand banner in near-black with electric-blue typography accents and sharp geometric forms.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="1" stop-color="#111d31"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070D"/>
+      <stop offset="1" stop-color="#0B1224"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#60a5fa"/>
-      <stop offset="1" stop-color="#22d3ee"/>
+    <linearGradient id="electric" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset=".52" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
     </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#2563eb" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#2563EB" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="microgrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#94a3b8" stroke-opacity=".055" stroke-width="1"/>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#93C5FD" opacity=".18"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="360" rx="18" fill="url(#background)"/>
-  <rect width="1200" height="360" rx="18" fill="url(#microgrid)"/>
-  <ellipse cx="1010" cy="170" rx="300" ry="250" fill="url(#glow)"/>
-  <rect x="0" y="0" width="8" height="360" rx="4" fill="url(#accent)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#dots)"/>
+  <ellipse cx="930" cy="170" rx="390" ry="270" fill="url(#halo)"/>
+
+  <path d="M850 -40H1010L780 400H620Z" fill="#0E1B38" opacity=".75"/>
+  <path d="M1035 -35H1110L880 395H805Z" fill="url(#electric)" opacity=".9"/>
+  <path d="M1165 -25H1215L985 385H935Z" fill="#38BDF8" opacity=".42"/>
+  <path d="M0 0H12V360H0Z" fill="url(#electric)"/>
+  <path d="M72 292H520" stroke="#2563EB" stroke-width="2" opacity=".9"/>
 
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <text x="76" y="82" fill="#7dd3fc" font-size="14" font-weight="700" letter-spacing="4">PORTFOLIO  /  2026</text>
-    <text x="72" y="164" fill="#f8fafc" font-size="66" font-weight="750" letter-spacing="-2">Tayyab Khan</text>
-    <rect x="76" y="190" width="66" height="4" rx="2" fill="url(#accent)"/>
-    <text x="76" y="235" fill="#e2e8f0" font-size="25" font-weight="600">Frontend Developer</text>
-    <text x="76" y="270" fill="#a9b8cc" font-size="18">WordPress  ·  Elementor  ·  WooCommerce</text>
-    <text x="76" y="316" fill="#7f93ad" font-size="14" letter-spacing="1.4">RESPONSIVE WEB EXPERIENCES  •  KARACHI, PAKISTAN</text>
+    <text x="76" y="70" fill="#60A5FA" font-size="14" font-weight="800" letter-spacing="5">PERSONAL PORTFOLIO</text>
+    <text x="70" y="164" fill="#FFFFFF" font-size="76" font-weight="800" letter-spacing="-3">Tayyab Khan</text>
+    <text x="76" y="216" fill="#93C5FD" font-size="27" font-weight="700" letter-spacing=".4">FRONTEND DEVELOPER</text>
+    <text x="76" y="253" fill="#C5D2E8" font-size="17" font-weight="500">Web experiences built with clarity, craft &amp; purpose.</text>
+    <text x="76" y="326" fill="#8CA4C8" font-size="13" font-weight="700" letter-spacing="2.2">WORDPRESS  /  ELEMENTOR  /  WOOCOMMERCE</text>
   </g>
 
-  <g transform="translate(835 66)">
-    <rect x="0" y="0" width="292" height="224" rx="16" fill="#101f35" fill-opacity=".82" stroke="#334b68" stroke-opacity=".8"/>
-    <path d="M0 48H292" stroke="#334b68" stroke-opacity=".8"/>
-    <circle cx="24" cy="24" r="5" fill="#60a5fa"/>
-    <circle cx="44" cy="24" r="5" fill="#64748b"/>
-    <circle cx="64" cy="24" r="5" fill="#64748b"/>
-    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17">
-      <text x="26" y="91" fill="#7dd3fc">01</text>
-      <text x="60" y="91" fill="#cbd5e1">&lt;design&gt;</text>
-      <text x="26" y="127" fill="#7dd3fc">02</text>
-      <text x="60" y="127" fill="#93c5fd">  build</text><text x="121" y="127" fill="#cbd5e1"> ( )</text>
-      <text x="26" y="163" fill="#7dd3fc">03</text>
-      <text x="60" y="163" fill="#cbd5e1">&lt;/create&gt;</text>
-      <rect x="60" y="185" width="9" height="18" rx="1" fill="#22d3ee" opacity=".9"/>
-    </g>
+  <g transform="translate(900 115)">
+    <path d="M0 42L42 0H112L70 42H0Z" fill="#60A5FA"/>
+    <path d="M34 82L116 0H166L84 82H34Z" fill="url(#electric)"/>
+    <path d="M92 82L174 0H204L122 82H92Z" fill="#38BDF8" opacity=".72"/>
   </g>
-
-  <path d="M800 66V290" stroke="url(#accent)" stroke-opacity=".55" stroke-width="1.5"/>
-  <text x="1128" y="326" text-anchor="end" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="2">DESIGN  ·  DEVELOP  ·  DELIVER</text>
+  <text x="1122" y="326" text-anchor="end" fill="#A8BDE0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">KARACHI, PAKISTAN</text>
 </svg>
