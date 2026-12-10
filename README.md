@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Tayyab Khan — Frontend Developer and WordPress Developer" width="100%" />
+  <img src="assets/profile-banner-v2.svg?v=2" alt="Tayyab Khan — Frontend Developer and WordPress Developer" width="100%" />
 </p>
 
 <!-- PROFILE INTRO -->
